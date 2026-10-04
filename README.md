@@ -1,4 +1,4 @@
-# hey, I'm Aadhya 
+# hey, I'm Aadhya!
 
 CS undergrad at PES University, Bengaluru. I like building things that actually work outside of notebooks — research that ships, models that run, and messy data turned into clear, defensible answers.
 
