@@ -2,7 +2,7 @@
 
 CS undergrad at PES University, Bengaluru. I like building things that actually work outside of notebooks — research that ships, models that run, and messy data turned into clear, defensible answers.
 
-Currently in my third year, juggling a capstone, a published paper, and too many open browser tabs.
+Currently in my final year, juggling a capstone, a published paper, and too many open browser tabs.
 
 ---
 
